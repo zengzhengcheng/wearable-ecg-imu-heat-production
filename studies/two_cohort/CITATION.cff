@@ -1,0 +1,16 @@
+cff-version: 1.2.0
+message: "If you use this software, cite the associated article and this software version. Cite the dataset separately when using its data."
+title: "Wearable electrocardiogram and motion for predicting heat production in growing pigs: a two-cohort study — analysis code"
+type: software
+version: "2.0.0"
+authors:
+  - family-names: "Zeng"
+    given-names: "Zhengcheng"
+repository-code: "https://github.com/zengzhengcheng/wearable-ecg-imu-heat-production"
+license: MIT
+keywords:
+  - animal monitoring
+  - electrocardiography
+  - inertial measurement unit
+  - indirect calorimetry
+  - heat production

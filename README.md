@@ -1,5 +1,11 @@
 # Wearable ECG–IMU sensing for pig heat-production prediction
 
+## Two-cohort study code
+
+The separate [two-cohort analysis](studies/two_cohort/README.md) accompanies **“Wearable electrocardiogram and motion for predicting heat production in growing pigs: a two-cohort study.”** It contains training, sensor ablation and figure/table reproduction code only. It uses the audited physical-time heat-production endpoint and a separate, controlled analysis dataset. It does not include that dataset, first-cohort raw/embargoed acquisitions, or reviewer access links.
+
+## Original single-cohort study (v1.0.0)
+
 Code and compact analysis assets accompanying **“Wearable ECG–IMU sensing: Predicting heat production in growing pigs with short-term calorimetry calibration.”**
 
 The study combines ECG, 10 Hz IMU and open-circuit respiration-calorimetry measurements from 12 growing pigs to predict heat production (HP) in 30-min analysis windows.
