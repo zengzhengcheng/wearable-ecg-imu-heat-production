@@ -5,7 +5,7 @@ This directory contains the two-cohort analysis code (software version `2.0.0`).
 - [`GitHub_training/`](GitHub_training/README.md): actual four-branch nested model selection, full fitting, frozen transfer and conditional modality ablation, adapted to the audited analysis-ready data format.
 - [`GitHub_code/`](GitHub_code/README.md): reproduce manuscript metrics and Figures 2–4 from archived predictions; does not fit models.
 
-Both workflows require separately supplied analysis inputs; this source tree does not provide the new datasets. The repository's root [MIT License](../../LICENSE) covers code. The original single-cohort analysis assets retain their separate [data notice](../../DATA_LICENSE.md).
+The full two-cohort workflows require separately supplied combined analysis inputs. The [cohort 2 analysis archive](data/README.md) contains 2,768 windows for the second cohort only; it is not a substitute for the combined training or figure input. The root [MIT License](../../LICENSE) covers code only. The original single-cohort analysis assets retain their separate [data notice](../../DATA_LICENSE.md).
 
 - ScienceDB source records: [cohort 1](https://doi.org/10.57760/sciencedb.00zyg) and [cohort 2](https://doi.org/10.57760/sciencedb.01b5e). Public DOI resolution for cohort 2 was not yet confirmed at this code update. Consult ScienceDB for the files' access terms. Neither DOI describes the controlled combined analysis table used by the two-cohort workflows.
 

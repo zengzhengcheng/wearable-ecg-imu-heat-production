@@ -2,7 +2,7 @@
 
 ## Two-cohort study code
 
-The separate [two-cohort analysis](studies/two_cohort/README.md) accompanies **“Wearable electrocardiogram and motion for predicting heat production in growing pigs: a two-cohort study.”** It contains training, sensor ablation and figure/table reproduction code only. It uses the audited physical-time heat-production endpoint and a separate, controlled analysis dataset. It does not include that dataset, first-cohort raw/embargoed acquisitions, or reviewer access links.
+The separate [two-cohort analysis](studies/two_cohort/README.md) accompanies **“Wearable electrocardiogram and motion for predicting heat production in growing pigs: a two-cohort study.”** It contains training, sensor ablation and figure/table reproduction code, with a separately documented [cohort 2 analysis archive](studies/two_cohort/data/README.md). It does not contain the controlled combined analysis inputs, first-cohort raw or embargoed acquisitions, or reviewer access links.
 
 ## Original single-cohort study (v1.0.0)
 
